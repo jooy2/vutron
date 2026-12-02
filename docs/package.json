@@ -14,13 +14,8 @@
   },
   "dependencies": {
     "vitepress": "^1.6.4",
-    "vitepress-i18n": "^1.4.0",
-    "vitepress-sidebar": "^1.40.0",
-    "vue": "^3.5.44"
-  },
-  "overrides": {
-    "vitepress-sidebar": {
-      "qsu": "1.21.0"
-    }
+    "vitepress-i18n": "^1.5.0",
+    "vitepress-sidebar": "^1.41.0",
+    "vue": "^3.5.46"
   }
 }
